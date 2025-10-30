@@ -16,6 +16,8 @@ elif c > b:
     print("third number is greater")
 
     print(f"greatest number found is : {a}, {b}, {c}")
+else:
+    print("all numbers are equal")
 
 
 
